@@ -18,6 +18,12 @@ c. Design/ implementation(include screenshots with explanations)
 2. The model is fitted using the train set and validated using the test set. The history is displayed for the model with no additional hidden layer and one with additional layer. We can see that the model does a better job at validating loss once additional layers are added.
 ![](https://github.com/irfancheemaa/LAB13/blob/main/screenshots/l.2.JPG)
 
+3. First n is set to 5 for the range that will be used to look at the images. Encoder and decoder are created to check images against each other. Then a loop is generated go over the images and then pass in the test image to see the results. 
+![](https://github.com/irfancheemaa/LAB13/blob/main/screenshots/l.3.JPG)
+
+4. This is just basic images of the plot history. 
+![](https://github.com/irfancheemaa/LAB13/blob/main/screenshots/l.4.JPG)
+
 d. Video link 
 e. Conclusion 
 i. What you have learned from the ICP
