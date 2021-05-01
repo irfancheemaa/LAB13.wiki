@@ -39,7 +39,16 @@ c. Design/ implementation(include screenshots with explanations)
 
 
 d. Video link 
+
+
 e. Conclusion 
+
+
 i. What you have learned from the ICP
 
-ii.What the challenges you have faced
+--- From this ICP I learned why a denoising autoencoder is used. The purpose of the denoising autoencoder is to force the autoencoder to learn useful features by adding random noise to its inputs and making it recover the original noise free data. Also the main point I took away from this ICP was that encoder compress the input and produce the code and the decoder reconstructs the input only using this code. 
+
+ii. What the challenges you have faced
+
+--- Had few issues how to setup the testing of the data.
+
