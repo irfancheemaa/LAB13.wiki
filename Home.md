@@ -11,7 +11,7 @@ b. Objective
 
 c. Design/ implementation(include screenshots with explanations)
 
-[Question 1 images]
+[Question 1, 2, and 4 images]
 1. The autoencoder model is created using encoding dimension of 32 floats. Which was obtained from using compression factor of 24.5 with the assumption that the input is 784 floats. Then the encoded representation of the model is created and additional hidden layer is added by incrementing the encoding dimension by 32, with activation of 'relu'. The previous encoded layer is attached to it by passing to the next layer. Similarly adding additional layer to decoded portion of the code. Then the model is mapped into inputs for its reconstruction and compiled. Once the model is created the it is loaded into is appropriate train and test data. The X_train and X_test will need to be normalized and converted to float before reshaping it.  
 ![](https://github.com/irfancheemaa/LAB13/blob/main/screenshots/l.1.JPG)
 
@@ -23,6 +23,20 @@ c. Design/ implementation(include screenshots with explanations)
 
 4. This is just basic images of the plot history. 
 ![](https://github.com/irfancheemaa/LAB13/blob/main/screenshots/l.4.JPG)
+
+[question 3 ,2 and 4 images]
+
+5. Only thing new added was the denoising and the previous code stayed the same. The purpose of of adding the denoising is to force the autoencoder to learn useful features by adding random noise to its inputs and making it recover the original noise free data. 
+![](https://github.com/irfancheemaa/LAB13/blob/main/screenshots/dn1.JPG)
+
+6. The images shows the test image by looping through n numbers of time. 
+![](https://github.com/irfancheemaa/LAB13/blob/main/screenshots/dn2.JPG)
+
+
+7. Visualizing the results and graphing it.
+![](https://github.com/irfancheemaa/LAB13/blob/main/screenshots/dn3.JPG)
+![](https://github.com/irfancheemaa/LAB13/blob/main/screenshots/d4.JPG)
+
 
 d. Video link 
 e. Conclusion 
