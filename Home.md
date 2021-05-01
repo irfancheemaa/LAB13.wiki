@@ -40,7 +40,7 @@ c. Design/ implementation(include screenshots with explanations)
 
 d. Video link 
 
-----https://umkc.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%2234cb76b4-a97e-4230-a18f-a96e01768c30%22
+----https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a91870bb-3a92-4fee-895b-ad1b003664c5
 
 e. Conclusion 
 
